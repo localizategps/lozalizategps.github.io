@@ -1,0 +1,1234 @@
+@@charset "UTF-8";
+
+body{
+	margin:0;
+	padding:0;
+	font-family:Gotham,"Helvetica Neue",Helvetica,Arial,sans-serif;
+	background:white;
+	overflow-x:hidden;
+}
+
+
+
+/* ========================= */
+/* MENU */
+/* ========================= */
+
+#menuSticky{
+	position:sticky;
+	top:0;
+	z-index:1000;
+	background:white;
+	box-shadow:0px 2px 10px rgba(0,0,0,0.1);
+	padding:10px 0;
+}
+
+#logo{
+	text-align:center;
+}
+
+#botonInicio{
+	text-align:right;
+}
+
+#botonContacto{
+	text-align:center;
+}
+
+#botonSoluciones{
+	text-align:left;
+}
+
+
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+#hero{
+	background-image:
+	linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+	url("imagenes/Fondo3.png");
+
+	background-size:cover;
+	background-position:center;
+	background-repeat:no-repeat;
+
+	padding:120px 80px;
+
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	gap:50px;
+}
+
+.heroTexto{
+	width:50%;
+}
+
+.heroImagen{
+	width:50%;
+	text-align:center;
+}
+
+.heroImagen img{
+	width:100%;
+	max-width:700px;
+}
+
+
+
+/* ========================= */
+/* TEXTOS HERO */
+/* ========================= */
+
+#texto1{
+	font-size:72px;
+	color:white;
+	line-height:1.1;
+	margin-bottom:20px;
+}
+
+#texto2{
+	font-size:30px;
+	color:#4acd00;
+	line-height:1.4;
+	margin-bottom:25px;
+}
+
+#texto3{
+	font-size:22px;
+	color:white;
+	line-height:1.6;
+}
+
+
+
+/* ========================= */
+/* INFO */
+/* ========================= */
+
+#infoEmpresa{
+	padding:120px 160px;
+	text-align:center;
+}
+
+#infoEmpresa h2{
+	font-size:55px;
+	color:#0069ca;
+	margin-bottom:40px;
+	line-height:1.2;
+}
+
+#infoEmpresa p{
+	font-size:24px;
+	line-height:1.8;
+	color:#333;
+	max-width:1100px;
+	margin:0 auto 35px auto;
+}
+
+
+
+/* ========================= */
+/* DROPDOWN */
+/* ========================= */
+
+.dropdown{
+	position:relative;
+	display:inline-block;
+}
+
+.dropdown-content{
+	display:none;
+	position:absolute;
+	background:white;
+	min-width:240px;
+	border-radius:15px;
+	overflow:hidden;
+	box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+	z-index:2000;
+}
+
+.dropdown-content a{
+	display:flex;
+	align-items:center;
+	padding:15px;
+	text-decoration:none;
+	color:#333;
+	transition:0.3s;
+}
+
+.dropdown-content a:hover{
+	background:#0069ca;
+	color:white;
+}
+
+.dropdown:hover .dropdown-content{
+	display:block;
+}
+
+.iconoMenu{
+	width:30px;
+	height:30px;
+	margin-right:10px;
+}
+
+
+
+/* ========================= */
+/* SOLUCIONES */
+/* ========================= */
+
+.misionVision{
+	background:linear-gradient(135deg,#0069ca,#004e96);
+	padding:120px 0;
+	overflow:hidden;
+}
+
+.contenidoMV{
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	gap:60px;
+	padding:0 80px;
+	margin-bottom:80px;
+}
+
+.textoMV{
+	width:45%;
+	color:white;
+}
+
+.textoMV h2{
+	font-size:72px;
+	margin-bottom:30px;
+	line-height:1.1;
+}
+
+.textoMV p{
+	font-size:24px;
+	line-height:1.6;
+}
+
+.imagenMV{
+	width:50%;
+}
+
+.imagenMV img{
+	width:100%;
+	max-width:700px;
+	border-radius:25px;
+}
+
+
+
+/* ========================= */
+/* SLIDER */
+/* ========================= */
+
+.sliderContainer{
+	position:relative;
+	display:flex;
+	align-items:center;
+	width:100%;
+}
+
+.cardsMV{
+	display:flex;
+	gap:35px;
+	overflow:hidden;
+	scroll-behavior:smooth;
+	padding:20px 100px;
+	width:100%;
+	box-sizing:border-box;
+}
+
+
+
+/* ========================= */
+/* CARDS */
+/* ========================= */
+
+.cardMV{
+	background:#f5f5f5;
+	min-width:320px;
+	max-width:320px;
+	padding:18px;
+	border-radius:25px;
+	box-shadow:0px 5px 15px rgba(0,0,0,0.15);
+	display:flex;
+	flex-direction:column;
+	flex-shrink:0;
+	text-align:center;
+}
+
+.imgSoluciones{
+	width:100%;
+	height:170px;
+	object-fit:cover;
+	border-radius:20px;
+	margin-bottom:18px;
+}
+
+.cardMV h3{
+	font-size:30px;
+	color:#0069ca;
+	line-height:1.1;
+	margin-bottom:10px;
+}
+
+.cardMV p{
+	font-size:18px;
+	color:#333;
+	line-height:1.5;
+	flex-grow:1;
+	margin-bottom:15px;
+}
+
+
+
+/* ========================= */
+/* BOTON */
+/* ========================= */
+
+.btnCard{
+	background:#0069ca;
+	color:white;
+	padding:14px 30px;
+	border-radius:12px;
+	text-decoration:none;
+	font-size:20px;
+	display:block;
+	width:100%;
+	box-sizing:border-box;
+	margin-top:auto;
+	transition:0.3s;
+}
+
+.btnCard:hover{
+	background:#4acd00;
+}
+
+
+
+/* ========================= */
+/* FLECHAS */
+/* ========================= */
+
+.flecha{
+	position:absolute;
+	width:60px;
+	height:60px;
+	border:none;
+	border-radius:50%;
+	background:rgba(255,255,255,0.95);
+	font-size:40px;
+	cursor:pointer;
+	z-index:100;
+	box-shadow:0px 5px 15px rgba(0,0,0,0.2);
+}
+
+.izquierda{
+	left:20px;
+}
+
+.derecha{
+	right:20px;
+}
+
+
+
+/* ========================= */
+/* WHATSAPP */
+/* ========================= */
+
+.whatsappFloat{
+	position:fixed;
+	right:30px;
+	bottom:30px;
+	width:75px;
+	height:75px;
+	background-color:#25D366;
+	border-radius:50%;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	box-shadow:0px 5px 15px rgba(0,0,0,0.25);
+	z-index:9999;
+	transition:0.3s;
+}
+
+.whatsappFloat:hover{
+	transform:scale(1.1);
+}
+
+.whatsappFloat img{
+	width:42px;
+	height:42px;
+}
+
+
+
+/* ========================= */
+/* HERO SATELITAL */
+/* ========================= */
+
+#heroSatelital{
+	width:100%;
+	height:90vh;
+	background-image:url("imagenes/fondo4.png");
+	background-size:cover;
+	background-position:center;
+	position:relative;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+}
+
+#heroSatelital{
+	width:100%;
+	height:90vh;
+	background-image:url("imagenes/fondo4.png");
+	background-size:cover;
+	background-position:center;
+	position:relative;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+}
+
+
+.overlayHero{
+	width:100%;
+	height:100%;
+	background:rgba(0,0,0,0.15);
+	display:flex;
+	align-items:center;
+	justify-content:center;
+}
+
+.heroContenido{
+	width:80%;
+	text-align:center;
+}
+
+.heroContenido h1{
+	font-size:75px;
+	color:white;
+	line-height:1.1;
+	margin-bottom:30px;
+}
+
+.heroContenido p{
+	font-size:24px;
+	color:white;
+	line-height:1.6;
+	margin-bottom:40px;
+}
+
+.btnHero{
+	display:inline-block;
+	padding:18px 40px;
+	background-color:#0066CC;
+	color:white;
+	text-decoration:none;
+	border-radius:12px;
+	font-size:18px;
+	font-weight:bold;
+	transition:0.3s;
+}
+
+.btnHero:hover{
+	background-color:#39B54A;
+}
+
+/* ========================= */
+/* HERO ACTIVOS */
+/* ========================= */
+
+
+#heroActivos{
+	width:100%;
+	height:90vh;
+	background-image:url("imagenes/activos.png");
+	background-size:cover;
+	background-position:center;
+	position:relative;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+}
+
+#heroSatelital{
+	width:100%;
+	height:90vh;
+	background-image:url("imagenes/fondo4.png");
+	background-size:cover;
+	background-position:center;
+	position:relative;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+}
+
+
+.overlayHero{
+	width:100%;
+	height:100%;
+	background:rgba(0,0,0,0.15);
+	display:flex;
+	align-items:center;
+	justify-content:center;
+}
+
+.heroContenido{
+	width:80%;
+	text-align:center;
+}
+
+.heroContenido h1{
+	font-size:75px;
+	color:white;
+	line-height:1.1;
+	margin-bottom:30px;
+}
+
+.heroContenido p{
+	font-size:24px;
+	color:white;
+	line-height:1.6;
+	margin-bottom:40px;
+}
+
+.btnHero{
+	display:inline-block;
+	padding:18px 40px;
+	background-color:#0066CC;
+	color:white;
+	text-decoration:none;
+	border-radius:12px;
+	font-size:18px;
+	font-weight:bold;
+	transition:0.3s;
+}
+
+.btnHero:hover{
+	background-color:#39B54A;
+}
+
+/* ========================= */
+/* HERO ACCESORIOS */
+/* ========================= */
+
+
+#heroAccesorios{
+	width:100%;
+	height:90vh;
+	background-image:url("imagenes/accesorios.png");
+	background-size:cover;
+	background-position:center;
+	position:relative;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+}
+
+#heroSatelital{
+	width:100%;
+	height:90vh;
+	background-image:url("imagenes/fondo4.png");
+	background-size:cover;
+	background-position:center;
+	position:relative;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+}
+
+
+.overlayHero{
+	width:100%;
+	height:100%;
+	background:rgba(0,0,0,0.15);
+	display:flex;
+	align-items:center;
+	justify-content:center;
+}
+
+.heroContenido{
+	width:80%;
+	text-align:center;
+}
+
+.heroContenido h1{
+	font-size:75px;
+	color:white;
+	line-height:1.1;
+	margin-bottom:30px;
+}
+
+.heroContenido p{
+	font-size:24px;
+	color:white;
+	line-height:1.6;
+	margin-bottom:40px;
+}
+
+.btnHero{
+	display:inline-block;
+	padding:18px 40px;
+	background-color:#0066CC;
+	color:white;
+	text-decoration:none;
+	border-radius:12px;
+	font-size:18px;
+	font-weight:bold;
+	transition:0.3s;
+}
+
+.btnHero:hover{
+	background-color:#39B54A;
+}
+
+
+/* INTRO */
+
+#introSatelital{
+	width:100%;
+	padding:100px 12%;
+	box-sizing:border-box;
+	text-align:center;
+	background-color:white;
+}
+
+#introSatelital h2{
+	font-size:52px;
+	color:#0066CC;
+	margin-bottom:20px;
+}
+
+.lineaAzul{
+	width:120px;
+	height:5px;
+	background-color:#39B54A;
+	margin:auto;
+	margin-bottom:40px;
+	border-radius:10px;
+}
+
+#introSatelital p{
+	font-size:22px;
+	line-height:1.8;
+	color:#444;
+	margin-bottom:30px;
+}
+
+
+
+
+/* PRODUCTOS */
+
+
+.productosSatelitales{
+	width:100%;
+	padding:100px 5%;
+	background-color:#F5F7FA;
+	box-sizing:border-box;
+}
+
+.productosSatelitales h2{
+	text-align:center;
+	font-size:60px;
+	color:#0066CC;
+	margin-bottom:70px;
+}
+
+.contenedorProductos{
+	display:flex;
+	justify-content:space-between;
+	flex-wrap:wrap;
+	gap:25px;
+}
+
+.productoCard{
+	width:23%;
+	background-color:white;
+	border-radius:25px;
+	padding:35px;
+	box-sizing:border-box;
+	box-shadow:0px 5px 20px rgba(0,0,0,0.08);
+	transition:0.3s;
+}
+
+.productoCard:hover{
+	transform:translateY(-10px);
+}
+
+.productoCard img{
+	width:100%;
+	height:220px;
+	object-fit:contain;
+	margin-bottom:25px;
+}
+
+.productoCard h3{
+    font-size: 30px;
+    color: #0066CC;
+    margin-bottom: 10px;
+    font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.productoCard h4{
+	font-size:18px;
+	color:#39B54A;
+	margin-bottom:25px;
+	line-height:1.5;
+	font-weight:normal;
+}
+
+.productoCard h5{
+	font-size:18px;
+	color:#444;
+	margin-bottom:25px;
+	line-height:1.5;
+	font-weight:normal;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+
+.productoCard ul{
+	padding-left:20px;
+	margin-bottom:30px;
+}
+
+.productoCard ul li{
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+    color: #444;
+    font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.productoCard a{
+	display:inline-block;
+	padding:14px 28px;
+	background-color:#0066CC;
+	color:white;
+	text-decoration:none;
+	border-radius:12px;
+	font-weight:bold;
+	transition:0.3s;
+}
+
+.productoCard a:hover{
+	background-color:#39B54A;
+}
+
+
+
+/* ========================= */
+/* CTA FINAL */
+/* ========================= */
+
+#ctaSatelital{
+	width: 100%;
+	height: 450px;
+	background-color: #0068D2;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.overlayCTA{
+	width:100%;
+	height:100%;
+	background:rgba(0,0,0,0.15);
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+	justify-content:center;
+	text-align:center;
+	padding:0 10%;
+	box-sizing:border-box;
+}
+
+.overlayCTA h2{
+	font-size:58px;
+	color:white;
+	margin-bottom:25px;
+}
+
+.overlayCTA p{
+	font-size:24px;
+	color:white;
+	line-height:1.7;
+	margin-bottom:40px;
+}
+
+.btnCTA{
+	display:inline-block;
+	padding:18px 40px;
+	background-color:#39B54A;
+	color:white;
+	text-decoration:none;
+	border-radius:12px;
+	font-size:18px;
+	font-weight:bold;
+	transition:0.3s;
+}
+
+.btnCTA:hover{
+	background-color:#0066CC;
+}
+
+
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+#footer{
+	width:100%;
+	background-color:#FFFFFF;
+	box-sizing:border-box;
+}
+
+
+
+/* ========================= */
+/* SOCIOS */
+/* ========================= */
+
+#socios{
+	width:100%;
+	background:white;
+	padding:35px 20px;
+	box-sizing:border-box;
+	text-align:center;
+}
+
+#socios h3{
+    font-size: 18px;
+    color: #7A7A7A;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.logosSocios{
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	flex-wrap:wrap;
+	gap:50px;
+}
+
+.logosSocios img{
+	max-width:180px;
+	height:40px;
+	width:auto;
+	object-fit:contain;
+	display:block;
+	opacity:.75;
+	transition:.3s ease;
+}
+
+.logosSocios img:hover{
+	opacity:1;
+	transform:scale(1.04);
+}
+
+
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:1200px){
+
+	#hero,
+	.contenidoMV{
+		flex-direction:column;
+		text-align:center;
+	}
+
+	.heroTexto,
+	.heroImagen,
+	.textoMV,
+	.imagenMV{
+		width:100%;
+	}
+
+	#infoEmpresa{
+		padding:100px 60px;
+	}
+
+	.productoCard{
+		width:48%;
+		margin-bottom:25px;
+	}
+
+	.heroContenido h1{
+		font-size:55px;
+	}
+}
+
+
+
+@media(max-width:768px){
+
+	#hero{
+		padding:100px 30px;
+	}
+
+	#texto1{
+		font-size:50px;
+	}
+
+	#texto2{
+		font-size:24px;
+	}
+
+	#texto3{
+		font-size:18px;
+	}
+
+	#infoEmpresa{
+		padding:80px 30px;
+	}
+
+	#infoEmpresa h2{
+		font-size:40px;
+	}
+
+	#infoEmpresa p,
+	.textoMV p{
+		font-size:20px;
+	}
+
+	.textoMV h2{
+		font-size:50px;
+	}
+
+	.cardsMV{
+		padding:20px 50px;
+	}
+
+	.cardMV{
+		min-width:280px;
+		max-width:280px;
+	}
+
+	.cardMV h3{
+		font-size:24px;
+	}
+
+	.cardMV p{
+		font-size:16px;
+	}
+
+	.btnCard{
+		font-size:17px;
+		padding:12px 20px;
+	}
+
+	.flecha{
+		width:50px;
+		height:50px;
+		font-size:30px;
+	}
+
+	.productoCard{
+		width:100%;
+	}
+
+	.heroContenido h1{
+		font-size:38px;
+	}
+
+	.heroContenido p{
+		font-size:20px;
+	}
+
+	#introSatelital h2{
+		font-size:38px;
+	}
+
+	.productosSatelitales h2{
+		font-size:40px;
+	}
+
+	.overlayCTA h2{
+		font-size:38px;
+	}
+
+	.overlayCTA p{
+		font-size:20px;
+	}
+
+	.logosSocios{
+		gap:25px;
+	}
+
+	.logosSocios img{
+		max-width:120px;
+		height:28px;
+	}
+}
+
+#quieneSomos{
+	padding:120px 160px;
+	text-align:center;
+}
+
+
+#quienesSomos h2{
+	font-size:55px;
+	color:#0069ca;
+	margin-bottom:40px;
+	margin-left: 40px;
+	margin-right: 40px;
+	line-height:1.2;
+
+	
+}
+
+#quienesSomos p{
+	font-size:24px;
+	line-height:1.8;
+	color:#333;
+	max-width:1100px;
+	margin:0 auto 35px auto;
+	margin-left: 40px;
+
+
+}
+/* ========================= */
+/* HERO COTIZACION */
+/* ========================= */
+
+#heroCotizacion{
+
+	width:100%;
+	height:55vh;
+
+	background:#0069ca;
+
+	display:flex;
+	align-items:center;
+	justify-content:center;
+}
+
+
+
+/* ========================= */
+/* FORMULARIO */
+/* ========================= */
+
+#contactoFormulario{
+	width:100%;
+	padding:120px 8%;
+	background-color:#F5F7FA;
+	box-sizing:border-box;
+}
+
+.infoContacto{
+	display:flex;
+	align-items:flex-start;
+	justify-content:space-between;
+	gap:60px;
+	flex-wrap:wrap;
+}
+
+
+
+/* TEXTO */
+
+.textoFormulario{
+	width:47%;
+}
+
+.textoFormulario h2{
+	font-size:60px;
+	line-height:1.1;
+	color:#0069ca;
+	margin-bottom:25px;
+}
+
+.textoFormulario p{
+	font-size:22px;
+	line-height:1.7;
+	color:#444;
+	margin-bottom:35px;
+}
+
+.textoFormulario img{
+	width:100%;
+	border-radius:25px;
+	object-fit:cover;
+	box-shadow:0px 5px 20px rgba(0,0,0,0.12);
+}
+
+
+
+/* CAJA FORMULARIO */
+
+.formularioBox{
+	width:47%;
+	background:white;
+	padding:40px;
+	border-radius:25px;
+	box-shadow:0px 5px 20px rgba(0,0,0,0.1);
+	box-sizing:border-box;
+}
+
+
+
+/* FORM */
+
+.formularioBox form{
+	display:flex;
+	flex-direction:column;
+	gap:18px;
+}
+
+.formularioBox label{
+    font-size: 16px;
+    color: #0069ca;
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+    font-family: Gotham, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+
+
+/* INPUTS */
+
+.formularioBox input,
+.formularioBox select,
+.formularioBox textarea{
+
+	width:100%;
+	padding:15px;
+
+	border:2px solid #D8E3F0;
+	border-radius:14px;
+
+	font-size:16px;
+	font-family:Gotham,"Helvetica Neue",Helvetica,Arial,sans-serif;
+
+	box-sizing:border-box;
+	outline:none;
+
+	transition:0.3s;
+}
+
+.formularioBox input:focus,
+.formularioBox select:focus,
+.formularioBox textarea:focus{
+
+	border-color:#0069ca;
+
+	box-shadow:0px 0px 8px rgba(0,105,202,0.2);
+}
+
+
+
+/* TEXTAREA */
+
+.formularioBox textarea{
+	height:130px;
+	resize:none;
+}
+
+
+
+/* FILAS */
+
+.filaForm{
+	display:flex;
+	gap:20px;
+}
+
+.filaForm div{
+	width:100%;
+}
+
+
+
+/* CHECKBOX */
+
+.checkForm{
+	display:flex;
+	align-items:center;
+	gap:10px;
+}
+
+.checkForm input{
+	width:auto;
+}
+
+.checkForm p{
+	font-size:14px;
+	color:#555;
+	margin:0;
+}
+
+
+
+/* BOTON */
+
+.btnFormulario{
+	width:100%;
+
+	padding:18px;
+
+	background-color:#0069ca;
+	color:white;
+
+	border:none;
+	border-radius:14px;
+
+	font-size:20px;
+	font-weight:bold;
+
+	cursor:pointer;
+	transition:0.3s;
+
+	font-family:Gotham,"Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+
+.btnFormulario:hover{
+	background-color:#39B54A;
+}
+
+
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:900px){
+
+	.textoFormulario,
+	.formularioBox{
+		width:100%;
+	}
+
+	.filaForm{
+		flex-direction:column;
+	}
+
+	.textoFormulario h2{
+		font-size:42px;
+	}
+
+	.textoFormulario p{
+		font-size:20px;
+	}
+
+}

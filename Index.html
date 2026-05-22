@@ -1,0 +1,514 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Localizate</title>
+
+<link href="estilos.css" rel="stylesheet" type="text/css">
+
+<script type="text/javascript">
+
+function MM_swapImgRestore() {
+  var i,x,a=document.MM_sr;
+  for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_preloadImages() {
+  var d=document;
+  if(d.images){
+    if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments;
+
+    for(i=0; i<a.length; i++){
+
+      if (a[i].indexOf("#")!=0){
+
+        d.MM_p[j]=new Image;
+        d.MM_p[j++].src=a[i];
+
+      }
+
+    }
+
+  }
+}
+
+function MM_findObj(n, d) {
+
+  var p,i,x;
+
+  if(!d) d=document;
+
+  if((p=n.indexOf("?"))>0&&parent.frames.length){
+
+    d=parent.frames[n.substring(p+1)].document;
+    n=n.substring(0,p);
+
+  }
+
+  if(!(x=d[n])&&d.all)
+    x=d.all[n];
+
+  for(i=0;!x&&i<d.forms.length;i++)
+    x=d.forms[i][n];
+
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++)
+    x=MM_findObj(n,d.layers[i].document);
+
+  if(!x && d.getElementById)
+    x=d.getElementById(n);
+
+  return x;
+}
+
+function MM_swapImage() {
+
+  var i,j=0,x,a=MM_swapImage.arguments;
+
+  document.MM_sr=new Array;
+
+  for(i=0;i<(a.length-2);i+=3)
+
+  if ((x=MM_findObj(a[i]))!=null){
+
+    document.MM_sr[j++]=x;
+
+    if(!x.oSrc)
+      x.oSrc=x.src;
+
+    x.src=a[i+2];
+
+  }
+
+}
+
+/* SLIDER */
+
+function scrollSlider(direction){
+
+  const slider = document.getElementById('sliderSoluciones');
+
+  const scrollAmount = 360;
+
+  slider.scrollBy({
+    left: direction * scrollAmount,
+    behavior: 'smooth'
+  });
+
+}
+
+</script>
+
+</head>
+
+<body onLoad="MM_preloadImages('imagenes/nosotros2.png','imagenes/cotizacion2.png','imagenes/soluciones2.png')">
+
+<!-- WHATSAPP -->
+
+<a href="https://wa.me/525517000204?text=Hola,%20quiero%20más%20información"
+target="_blank"
+class="whatsappFloat">
+
+<img src="SVG/whatsapp.svg" alt="WhatsApp">
+
+</a>
+
+<main id="contenedor">
+
+<!-- MENU -->
+
+<table width="100%" border="0" id="menuSticky">
+
+<tbody>
+
+<tr>
+
+<td width="279" id="logo">
+
+<a href="Index.html">
+
+<img src="imagenes/LOCALIZATE 2023.png"
+width="80%"
+alt="">
+
+</a>
+
+</td>
+
+<td width="213" id="botonInicio">
+
+<a href="Nosotros.html"
+onMouseOut="MM_swapImgRestore()"
+onMouseOver="MM_swapImage('Nosotros','','imagenes/nosotros2.png',1)">
+
+<img src="imagenes/nosotros.png"
+alt=""
+width="55%"
+id="Nosotros">
+
+</a>
+
+</td>
+
+<td width="213" id="botonContacto">
+
+<a href="Cotizacion.html"
+onMouseOut="MM_swapImgRestore()"
+onMouseOver="MM_swapImage('Contacto','','imagenes/cotizacion2.png',1)">
+
+<img src="imagenes/cotizacion.png"
+alt=""
+width="50%"
+id="Contacto">
+
+</a>
+
+</td>
+
+<td width="213" id="botonSoluciones">
+
+<div class="dropdown">
+
+<a href="#"
+onMouseOut="MM_swapImgRestore()"
+onMouseOver="MM_swapImage('Soluciones','','imagenes/soluciones2.png',1)">
+
+<img src="imagenes/soluciones.png"
+alt=""
+width="50%"
+id="Soluciones">
+
+</a>
+
+<div class="dropdown-content">
+
+<a href="Rastreosatelital.html" style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+<img src="SVG/rastreo.svg"
+alt=""
+class="iconoMenu">
+
+Rastreo Satelital
+
+</a>
+
+<a href="RatreoActivos.html" style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+<img src="SVG/activos.svg"
+alt=""
+class="iconoMenu">
+
+<span style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">Rastreo</span> de activos </a>
+
+<a href="Accesorios.html">
+
+<img src="SVG/accesorios.svg"
+alt=""
+class="iconoMenu">
+
+<span style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">Accesorios</span> </a>
+
+<a href="https://rastreo.localizate.com.mx/?lang=en" style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+<img src="SVG/monitoreo.svg"
+alt=""
+class="iconoMenu">
+
+Monitoreo
+</a>
+
+</div>
+
+</div>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+<!-- HERO -->
+
+<section id="hero">
+
+<div class="heroTexto">
+
+<h1 id="texto1" style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+NO IMPORTA DÓNDE ESTÉS
+
+</h1>
+
+<h2 id="texto2" style="color: white; font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif;">
+
+Confía en nosotros para proteger tus vehículos
+con nuestros sistemas GPS de última generación.
+
+</h2>
+
+<p id="texto3" style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+¿Listo para tener la seguridad y el control
+que necesitas?
+
+Descúbrelo ahora.
+
+</p>
+
+</div>
+
+<div class="heroImagen">
+
+</div>
+
+</section>
+
+<!-- INFO EMPRESA -->
+
+<section id="infoEmpresa">
+
+<h2 style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Más de 15 años protegiendo lo que más importa
+
+</h2>
+
+<p style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Somos una empresa mexicana con más de 15 años
+de experiencia, especializada en servicios
+de geolocalización de activos móviles.
+
+Ofrecemos soluciones confiables con innovación
+aplicada a tu seguridad.
+
+</p>
+
+<p style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Brindamos servicio al cliente personalizado,
+ofreciendo soluciones a la medida de cada cliente.
+
+Con nuestros dispositivos GPS puedes tener
+control total de tus activos en tiempo real.
+
+</p>
+
+<p style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Estamos comprometidos con lo que hacemos
+y contamos con alianzas estratégicas
+que nos brindan seguridad en cada ruta.
+
+</p>
+
+</section>
+
+<!-- SOLUCIONES -->
+
+<section class="misionVision">
+
+<div class="contenidoMV">
+
+<div class="textoMV">
+
+<h2 style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Nuestras soluciones
+
+</h2>
+
+<p style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Cada servicio que ofrecemos está pensado
+para mejorar la seguridad, el monitoreo
+y la tranquilidad de quienes confían
+en nosotros.
+
+</p>
+
+</div>
+
+<div class="imagenMV"></div>
+
+</div>
+
+<!-- SLIDER -->
+
+<div class="sliderContainer">
+
+<button class="flecha izquierda"
+onclick="scrollSlider(-1)">
+
+❮
+
+</button>
+
+<div class="cardsMV" id="sliderSoluciones">
+
+<!-- CARD 1 -->
+
+<div class="cardMV">
+
+<img src="imagenes/activos.png"
+class="imgSoluciones"
+alt="">
+
+<h3 style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Rastreo de activos
+
+</h3>
+
+<p style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Monitorea en tiempo real tus unidades,
+previene robos y mejora la eficiencia
+de tu patrimonio.
+
+</p>
+
+<a href="RatreoActivos.html"
+class="btnCard">
+
+<span style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">Conoce</span> <span style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">más</span> </a>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="cardMV">
+
+<img src="imagenes/satelital.png"
+class="imgSoluciones"
+alt="">
+
+<h3 style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Rastreo satelital
+
+</h3>
+
+<p style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+No importa dónde estén tus activos,
+sabrás su ubicación en todo momento.
+
+</p>
+
+<a href="Rastreosatelital.html"
+class="btnCard">
+
+<span style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">Conoce</span> <span style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">más</span></a>
+
+</div>
+
+<!-- CARD 4 -->
+
+<div class="cardMV">
+
+<img src="imagenes/accesorios.png"
+class="imgSoluciones"
+alt="">
+
+<h3 style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Accesorios de seguridad
+
+</h3>
+
+<p style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Agrega tecnología que te da mayor control
+y reduce riesgos de tu operación.
+
+</p>
+
+<a href="Accesorios.html"
+class="btnCard" style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Conoce más
+
+</a>
+
+</div>
+
+<!-- CARD 5 -->
+
+<div class="cardMV">
+
+<img src="imagenes/monitores.png"
+class="imgSoluciones"
+alt="">
+
+<h3 style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Monitoreo
+
+</h3>
+
+<p style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Visualiza todas tus unidades en tiempo real
+desde tu PC o tu celular.
+
+</p>
+
+<a href="https://rastreo.localizate.com.mx/"
+target="_blank"
+class="btnCard" style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Conoce más
+
+</a>
+
+</div>
+
+</div>
+
+<button class="flecha derecha"
+onclick="scrollSlider(1)">
+
+❯
+
+</button>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer id="footer">
+
+<div id="socios">
+
+<h3 style="font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+
+Socios comerciales
+
+</h3>
+
+<div class="logosSocios">
+
+<img src="SVG/socio1.svg" alt="Socio 1">
+
+<img src="SVG/socio2.svg" alt="Socio 2">
+
+<img src="SVG/socio3.svg" alt="Socio 3">
+
+<img src="SVG/socio4.svg" alt="Socio 4">
+<img src="SVG/socio5.svg" alt="Socio 5">
+
+</div>
+
+</div>
+
+</footer>
+
+</main>
+
+</body>
+</html>
